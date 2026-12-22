@@ -324,3 +324,28 @@ body {
     display: none; /* Can add a mobile hamburger or keep links compact */
   }
 }
+
+
+
+button.tab {
+  background: transparent;
+  border: 1px solid transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+
+.hero-buttons button {
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+

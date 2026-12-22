@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name — Software Engineer Portfolio</title>
+  <title>Tao Chen — Software Engineer Portfolio</title>
   <link rel="stylesheet" href="style.css">
-  
+
   <!-- Free Google Fonts (High readability & colorblind accessible) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,106 +17,213 @@
   <header class="navbar">
     <div class="nav-container">
       <div class="logo">
-        <span class="logo-badge">RC</span>
-        <span class="logo-text">ryan.dev</span>
+        <span class="logo-badge">TC</span>
+        <span class="logo-text">taochen.dev</span>
       </div>
-      <nav class="nav-tabs">
-        <a href="#about" class="tab active">About Me</a>
-        <a href="projects.html" class="tab">Projects</a>
-        <a href="experience.html" class="tab">Experience</a>
-        <a href="skills.html" class="tab">Skills</a>
-        <a href="contact.html" class="tab">Contact</a>
+      <nav class="nav-tabs" role="tablist" aria-label="Portfolio sections">
+        <button type="button" class="tab active" role="tab" aria-selected="true" data-tab="about">About Me</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="projects">Projects</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="experience">Experience</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="skills">Skills</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="contact">Contact</button>
       </nav>
-      <a href="resume.pdf" class="btn-resume" target="_blank">Resume</a>
+      <a href="resume.pdf" class="btn-resume" target="_blank" rel="noopener noreferrer">Resume</a>
     </div>
   </header>
 
-  <main class="portfolio-container" id="about">
-    
-    <!-- 2. HERO SECTION (Intro + Photo) -->
-    <section class="hero-section">
-      <div class="hero-photo-wrapper">
-        <img src="me.jpg" alt="Your Name" class="hero-photo">
-        <div class="location-tag">
-          <span class="status-dot"></span> Based in Orlando, FL
-        </div>
-      </div>
-      
-      <div class="hero-text">
-        <span class="greeting">Hi, I'm Tao 👋</span>
-        <h1>Building Intelligent Applications &amp; Full-Stack Systems</h1>
-        <p>
-          Computer Science student at UCF. I design and engineer responsive web apps, data pipelines, and AI-assisted workflows. Focused on clean code and practical solutions.
-        </p>
-        <div class="hero-buttons">
-          <a href="#projects" class="btn-primary">View My Work &darr;</a>
-          <a href="#contact" class="btn-outline">Let's Chat</a>
-        </div>
-      </div>
-    </section>
+  <main class="portfolio-container">
 
-    <!-- 3. AT-A-GLANCE SUMMARY CARDS -->
-    <section class="summary-grid">
-      
-      <!-- CARD 1: EDUCATION -->
-      <div class="summary-card">
-        <div class="card-header">
-          <span class="icon">🎓</span>
-          <h3>Education</h3>
+    <!-- TAB 1: ABOUT ME (保留你原来的 Hero + 三张总览卡片) -->
+    <div class="tab-panel active" id="panel-about" role="tabpanel">
+      <section class="hero-section">
+        <div class="hero-photo-wrapper">
+          <img src="me.jpg" alt="Tao Chen" class="hero-photo">
+          <div class="location-tag">
+            <span class="status-dot" aria-hidden="true"></span> Based in Orlando, FL
+          </div>
         </div>
-        <p class="card-title">B.S. Computer Science</p>
-        <p class="card-subtitle">University of Central Florida (Expected 2026)</p>
-        <p class="card-meta">GPA: 3.8 • AI &amp; Systems Focus</p>
-      </div>
 
-      <!-- CARD 2: EXPERIENCE -->
-      <div class="summary-card">
+        <div class="hero-text">
+          <span class="greeting">Hi, I'm Tao <span aria-hidden="true">👋</span></span>
+          <h1>Building Intelligent Applications &amp; Full-Stack Systems</h1>
+          <p>
+            Computer Science student at UCF. I design and engineer responsive web apps, data pipelines, and AI-assisted workflows. Focused on clean code and practical solutions.
+          </p>
+          <div class="hero-buttons">
+            <button type="button" class="btn-primary" data-jump-tab="projects">View My Work &darr;</button>
+            <button type="button" class="btn-outline" data-jump-tab="contact">Let's Chat</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="summary-grid">
+        <!-- CARD 1: EDUCATION -->
+        <div class="summary-card">
+          <div class="card-header">
+            <span class="icon" aria-hidden="true">🎓</span>
+            <h3>Education</h3>
+          </div>
+          <p class="card-title">B.S. Computer Science</p>
+          <p class="card-subtitle">University of Central Florida (Expected 2027)</p>
+          <p class="card-meta">AI, Systems &amp; Data Focus</p>
+        </div>
+
+        <!-- CARD 2: EXPERIENCE -->
+        <div class="summary-card">
+          <div class="card-header">
+            <span class="icon" aria-hidden="true">💼</span>
+            <h3>Experience</h3>
+            <span class="pill">Timeline</span>
+          </div>
+          <ul class="card-list">
+            <li>
+              <strong>AI Automation &amp; Systems Intern</strong>
+              <span>Workflow automation &amp; quoting pipelines</span>
+            </li>
+            <li>
+              <strong>Undergraduate AI Research</strong>
+              <span>Data analysis &amp; software validation</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- CARD 3: TECHNICAL TOOLKIT -->
+        <div class="summary-card">
+          <div class="card-header">
+            <span class="icon" aria-hidden="true">🔧</span>
+            <h3>Technical Toolkit</h3>
+          </div>
+          <div class="skills-group">
+            <span class="skill-label">Languages:</span>
+            <div class="badges">
+              <span class="badge">Python</span>
+              <span class="badge">Java</span>
+              <span class="badge">C</span>
+              <span class="badge">JavaScript</span>
+              <span class="badge">HTML/CSS</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <span class="skill-label">Tools:</span>
+            <div class="badges">
+              <span class="badge">Git</span>
+              <span class="badge">GitHub</span>
+              <span class="badge">VS Code</span>
+              <span class="badge">R / RStudio</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- TAB 2: PROJECTS -->
+    <div class="tab-panel" id="panel-projects" role="tabpanel" hidden>
+      <section class="summary-grid">
+        <div class="summary-card">
+          <div class="card-header">
+            <h3>Personal Portfolio</h3>
+            <span class="pill">HTML / CSS / JS</span>
+          </div>
+          <p class="card-subtitle">Dark-mode Bento Grid portfolio hosted on GitHub Pages with accessible contrast.</p>
+        </div>
+        <div class="summary-card">
+          <div class="card-header">
+            <h3>Workflow Automation</h3>
+            <span class="pill">Python / AI</span>
+          </div>
+          <p class="card-subtitle">Automated quote and business workflows with validation checks.</p>
+        </div>
+        <div class="summary-card">
+          <div class="card-header">
+            <h3>Research Data Pipeline</h3>
+            <span class="pill">Time Series</span>
+          </div>
+          <p class="card-subtitle">Data preprocessing and software validation for physiological signals.</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- TAB 3: EXPERIENCE -->
+    <div class="tab-panel" id="panel-experience" role="tabpanel" hidden>
+      <section class="summary-card">
         <div class="card-header">
-          <span class="icon">💼</span>
           <h3>Experience</h3>
-          <span class="pill">Timeline</span>
         </div>
         <ul class="card-list">
           <li>
-            <strong>Software Engineering Intern</strong>
-            <span>Automation &amp; Full-Stack</span>
+            <strong>AI Automation &amp; Systems Intern — dasFlow Custom Sublimation Apparel</strong>
+            <span>Automated business workflows and customer quote processes on UCF campus.</span>
           </li>
           <li>
-            <strong>Undergrad Research Assistant</strong>
-            <span>Data systems &amp; optimization</span>
+            <strong>Assisting Instructor — Florida Film and STEM Academy</strong>
+            <span>Supported student coding rooms, workshops, and field studies.</span>
+          </li>
+          <li>
+            <strong>Undergraduate AI Research Contributor</strong>
+            <span>Wrote data analysis code and supported research software validation.</span>
           </li>
         </ul>
-      </div>
+      </section>
+    </div>
 
-      <!-- CARD 3: TECHNICAL TOOLKIT -->
-      <div class="summary-card">
-        <div class="card-header">
-          <span class="icon">🔧</span>
-          <h3>Technical Toolkit</h3>
-        </div>
-        <div class="skills-group">
-          <span class="skill-label">Languages:</span>
+    <!-- TAB 4: SKILLS -->
+    <div class="tab-panel" id="panel-skills" role="tabpanel" hidden>
+      <section class="summary-grid">
+        <div class="summary-card">
+          <div class="card-header">
+            <h3>Languages</h3>
+          </div>
           <div class="badges">
             <span class="badge">Python</span>
+            <span class="badge">C</span>
             <span class="badge">Java</span>
             <span class="badge">JavaScript</span>
-            <span class="badge">C</span>
-            <span class="badge">HTML/CSS</span>
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
           </div>
         </div>
-        <div class="skills-group">
-          <span class="skill-label">Tools:</span>
+        <div class="summary-card">
+          <div class="card-header">
+            <h3>Developer Tools</h3>
+          </div>
           <div class="badges">
-            <span class="badge">React</span>
-            <span class="badge">Node.js</span>
             <span class="badge">Git</span>
-            <span class="badge">SQL</span>
+            <span class="badge">GitHub</span>
+            <span class="badge">VS Code</span>
+            <span class="badge">RStudio</span>
+            <span class="badge">StatCrunch</span>
           </div>
         </div>
-      </div>
+        <div class="summary-card">
+          <div class="card-header">
+            <h3>Core CS</h3>
+          </div>
+          <div class="badges">
+            <span class="badge">Data Structures</span>
+            <span class="badge">Recursion</span>
+            <span class="badge">Trees &amp; Tries</span>
+            <span class="badge">Hash Tables</span>
+          </div>
+        </div>
+      </section>
+    </div>
 
-    </section>
+    <!-- TAB 5: CONTACT -->
+    <div class="tab-panel" id="panel-contact" role="tabpanel" hidden>
+      <section class="summary-card">
+        <div class="card-header">
+          <h3>Contact</h3>
+        </div>
+        <p class="card-subtitle">Open to Software Engineering, AI Engineering, and Data Science internships.</p>
+        <div class="hero-buttons">
+          <button type="button" class="btn-primary" id="copyEmailBtn" data-email="your-email@example.com">Copy Email</button>
+          <a href="https://github.com/RyanC320" class="btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
+    </div>
+
   </main>
 
+  <script src="app.js"></script>
 </body>
 </html>
